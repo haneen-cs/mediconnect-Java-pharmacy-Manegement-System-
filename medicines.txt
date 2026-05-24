@@ -1,0 +1,5 @@
+1,Adol,50.0,39
+2,Panadol,45.0,30
+3,VitamenC,80.0,10
+4,Omega3,70.0,48
+5,klacid,60.0,30
